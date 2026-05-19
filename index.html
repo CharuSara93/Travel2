@@ -1,0 +1,1344 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Travel to Sri Lanka | Discover Paradise</title>
+<meta name="description" content="Discover the beauty of Sri Lanka - a paradise of nature, history, culture, and adventure.">
+<meta name="keywords" content="Sri Lanka tourism, travel Sri Lanka, Sigiriya, Ella, Kandy, beaches, wildlife, temples, vacation">
+<meta name="author" content="Travel to Sri Lanka">
+<meta property="og:title" content="Travel to Sri Lanka | Discover Paradise">
+<meta property="og:description" content="Discover the beauty of Sri Lanka - a paradise of nature, history, culture, and adventure.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+:root{--primary:#D4A853;--primary-dark:#B8923E;--secondary:#1B4D3E;--accent:#E85D4E;--dark:#0F1729;--dark-light:#1A2332;--light:#F8F6F1;--cream:#FDF8F0;--glass:rgba(255,255,255,0.08);--glass-border:rgba(255,255,255,0.15);--gold-gradient:linear-gradient(135deg,#D4A853 0%,#F0D78C 50%,#D4A853 100%);--ocean-gradient:linear-gradient(135deg,#1B4D3E 0%,#2D6A4F 50%,#40916C 100%);--sunset-gradient:linear-gradient(135deg,#E85D4E 0%,#F4A261 50%,#E9C46A 100%);--transition:all 0.4s cubic-bezier(0.4,0,0.2,1);--shadow-lg:0 25px 50px -12px rgba(0,0,0,0.5);--shadow-glow:0 0 40px rgba(212,168,83,0.3);}
+[data-theme="light"]{--dark:#F8F6F1;--dark-light:#FFFFFF;--light:#1A2332;--cream:#FFFFFF;--glass:rgba(0,0,0,0.05);--glass-border:rgba(0,0,0,0.1);}
+*{margin:0;padding:0;box-sizing:border-box;}html{scroll-behavior:smooth;}
+body{font-family:'Poppins',sans-serif;background:var(--dark);color:var(--light);overflow-x:hidden;transition:background 0.5s ease,color 0.5s ease;}
+::selection{background:var(--primary);color:var(--dark);}
+::-webkit-scrollbar{width:8px;}::-webkit-scrollbar-track{background:var(--dark);}::-webkit-scrollbar-thumb{background:var(--primary);border-radius:4px;}
+
+/* NO LOADING SCREEN - page loads instantly */
+
+/* Navbar */
+.navbar{position:fixed;top:0;left:0;right:0;z-index:1000;padding:18px 5%;display:flex;align-items:center;justify-content:space-between;transition:var(--transition);background:transparent;}
+.navbar.scrolled{background:rgba(15,23,41,0.92);backdrop-filter:blur(20px);padding:14px 5%;box-shadow:0 4px 30px rgba(0,0,0,0.3);}
+[data-theme="light"] .navbar.scrolled{background:rgba(248,246,241,0.92);}
+.nav-logo{font-family:'Playfair Display',serif;font-size:1.5rem;font-weight:700;background:var(--gold-gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;text-decoration:none;display:flex;align-items:center;gap:8px;}
+.nav-logo i{font-size:1.3rem;color:var(--primary);-webkit-text-fill-color:var(--primary);}
+.nav-links{display:flex;align-items:center;gap:30px;list-style:none;}
+.nav-links a{color:var(--light);text-decoration:none;font-size:0.85rem;font-weight:500;letter-spacing:0.5px;position:relative;transition:var(--transition);padding:4px 0;}
+.nav-links a::after{content:'';position:absolute;bottom:0;left:0;width:0;height:2px;background:var(--gold-gradient);transition:var(--transition);}
+.nav-links a:hover::after{width:100%;}.nav-links a:hover{color:var(--primary);}
+.nav-actions{display:flex;align-items:center;gap:15px;}
+.theme-toggle,.mobile-menu-btn{background:var(--glass);border:1px solid var(--glass-border);color:var(--light);width:40px;height:40px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:1rem;transition:var(--transition);backdrop-filter:blur(10px);}
+.theme-toggle:hover,.mobile-menu-btn:hover{background:var(--primary);color:var(--dark);}
+.mobile-menu-btn{display:none;}
+.mobile-nav{position:fixed;top:0;right:-100%;width:280px;height:100vh;background:var(--dark-light);z-index:1001;padding:70px 25px 25px;transition:right 0.4s cubic-bezier(0.4,0,0.2,1);box-shadow:-10px 0 40px rgba(0,0,0,0.5);}
+.mobile-nav.active{right:0;}
+.mobile-nav-overlay{position:fixed;inset:0;background:rgba(0,0,0,0.6);z-index:1000;opacity:0;visibility:hidden;transition:var(--transition);}
+.mobile-nav-overlay.active{opacity:1;visibility:visible;}
+.mobile-nav ul{list-style:none;}.mobile-nav li{margin-bottom:4px;}
+.mobile-nav a{display:block;color:var(--light);text-decoration:none;padding:12px 16px;border-radius:10px;font-size:0.95rem;font-weight:500;transition:var(--transition);border:1px solid transparent;}
+.mobile-nav a:hover{background:var(--glass);border-color:var(--glass-border);color:var(--primary);padding-left:24px;}
+.mobile-nav-close{position:absolute;top:15px;right:15px;background:none;border:none;color:var(--light);font-size:1.4rem;cursor:pointer;width:36px;height:36px;display:flex;align-items:center;justify-content:center;border-radius:50%;transition:var(--transition);}
+.mobile-nav-close:hover{background:var(--glass);color:var(--primary);}
+
+/* Hero - CSS gradient background instead of images */
+.hero{position:relative;height:100vh;min-height:600px;display:flex;align-items:center;justify-content:center;overflow:hidden;background:linear-gradient(135deg,#0f1729 0%,#1a2332 40%,#1b4d3e 100%);}
+.hero::before{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23d4a853' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");opacity:0.5;}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,23,41,0.2) 0%,rgba(15,23,41,0.6) 60%,rgba(15,23,41,0.9) 100%);z-index:1;}
+.hero-content{position:relative;z-index:2;text-align:center;padding:0 20px;max-width:800px;}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;padding:8px 20px;background:var(--glass);border:1px solid var(--glass-border);border-radius:50px;font-size:0.8rem;letter-spacing:2px;text-transform:uppercase;color:var(--primary);margin-bottom:25px;backdrop-filter:blur(10px);}
+.hero-title{font-family:'Playfair Display',serif;font-size:clamp(2.2rem,5vw,4.5rem);font-weight:800;line-height:1.1;margin-bottom:15px;}
+.hero-title .highlight{background:var(--gold-gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+.hero-subtitle{font-family:'Cormorant Garamond',serif;font-size:clamp(1.1rem,2vw,1.6rem);font-style:italic;color:rgba(255,255,255,0.8);margin-bottom:35px;letter-spacing:1px;}
+.hero-cta{display:inline-flex;align-items:center;gap:12px;padding:16px 40px;background:var(--gold-gradient);color:var(--dark);text-decoration:none;font-weight:600;font-size:0.95rem;border-radius:50px;border:none;cursor:pointer;position:relative;overflow:hidden;transition:var(--transition);box-shadow:var(--shadow-glow);}
+.hero-cta:hover{transform:translateY(-3px);box-shadow:0 15px 40px rgba(212,168,83,0.5);}
+.hero-cta i{transition:transform 0.3s ease;}.hero-cta:hover i{transform:translateX(5px);}
+.hero-stats{position:absolute;bottom:35px;left:50%;transform:translateX(-50%);z-index:2;display:flex;gap:40px;padding:18px 35px;background:var(--glass);border:1px solid var(--glass-border);border-radius:16px;backdrop-filter:blur(20px);}
+.hero-stat{text-align:center;}.hero-stat-number{font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:700;color:var(--primary);line-height:1;}
+.hero-stat-label{font-size:0.7rem;color:rgba(255,255,255,0.6);text-transform:uppercase;letter-spacing:2px;margin-top:4px;}
+.hero-scroll{position:absolute;bottom:15px;left:50%;transform:translateX(-50%);z-index:2;animation:bounce 2s infinite;}
+.hero-scroll i{font-size:1.3rem;color:var(--primary);}
+@keyframes bounce{0%,20%,50%,80%,100%{transform:translateX(-50%)translateY(0);}40%{transform:translateX(-50%)translateY(-10px);}60%{transform:translateX(-50%)translateY(-5px);}}
+
+/* Sections */
+section{padding:80px 5%;position:relative;}
+.section-header{text-align:center;max-width:650px;margin:0 auto 50px;}
+.section-label{display:inline-block;padding:6px 18px;background:var(--gold-gradient);color:var(--dark);font-size:0.7rem;font-weight:600;text-transform:uppercase;letter-spacing:3px;border-radius:50px;margin-bottom:18px;}
+.section-title{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:700;margin-bottom:12px;line-height:1.2;}
+.section-title .highlight{background:var(--gold-gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+.section-desc{font-size:1rem;color:rgba(255,255,255,0.6);line-height:1.7;}
+[data-theme="light"] .section-desc{color:rgba(26,35,50,0.6);}
+
+/* Destinations - CSS gradient cards instead of images */
+.destinations{background:linear-gradient(180deg,var(--dark) 0%,var(--dark-light) 50%,var(--dark) 100%);}
+.destinations-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:25px;max-width:1300px;margin:0 auto;}
+.destination-card{position:relative;border-radius:20px;overflow:hidden;height:380px;cursor:pointer;background:linear-gradient(135deg,#1a2332 0%,#0f1729 100%);border:1px solid var(--glass-border);transition:var(--transition);}
+.destination-card::before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(15,23,41,0.9) 70%,rgba(15,23,41,0.98) 100%);z-index:1;transition:var(--transition);}
+.destination-card:hover{transform:translateY(-5px);border-color:var(--primary);box-shadow:var(--shadow-glow);}
+.destination-card:hover::before{background:linear-gradient(180deg,rgba(15,23,41,0.5) 0%,rgba(15,23,41,0.95) 60%,rgba(15,23,41,1) 100%);}
+.destination-bg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:6rem;color:rgba(212,168,83,0.1);z-index:0;transition:var(--transition);}
+.destination-card:hover .destination-bg{color:rgba(212,168,83,0.2);transform:scale(1.1);}
+.destination-content{position:absolute;bottom:0;left:0;right:0;padding:25px;z-index:2;}
+.destination-icon{width:45px;height:45px;background:var(--gold-gradient);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;color:var(--dark);margin-bottom:12px;transition:var(--transition);}
+.destination-card:hover .destination-icon{transform:scale(1.1);}
+.destination-name{font-family:'Playfair Display',serif;font-size:1.3rem;font-weight:700;margin-bottom:6px;}
+.destination-province{display:inline-flex;align-items:center;gap:5px;font-size:0.75rem;color:var(--primary);margin-bottom:8px;}
+.destination-desc{font-size:0.85rem;color:rgba(255,255,255,0.7);line-height:1.5;margin-bottom:12px;}
+.destination-season{display:inline-flex;align-items:center;gap:6px;padding:6px 14px;background:var(--glass);border:1px solid var(--glass-border);border-radius:50px;font-size:0.75rem;color:rgba(255,255,255,0.8);backdrop-filter:blur(10px);}
+.destination-season i{color:var(--primary);}
+
+/* Historical */
+.historical{background:var(--dark-light);position:relative;overflow:hidden;}
+.timeline{max-width:900px;margin:0 auto;position:relative;}
+.timeline::before{content:'';position:absolute;left:50%;top:0;bottom:0;width:2px;background:linear-gradient(180deg,transparent,var(--primary),transparent);transform:translateX(-50%);}
+.timeline-item{display:flex;justify-content:flex-end;padding-right:50%;position:relative;margin-bottom:50px;}
+.timeline-item:nth-child(even){justify-content:flex-start;padding-right:0;padding-left:50%;}
+.timeline-dot{position:absolute;left:50%;top:18px;transform:translateX(-50%);width:18px;height:18px;background:var(--dark);border:3px solid var(--primary);border-radius:50%;z-index:2;box-shadow:0 0 15px rgba(212,168,83,0.4);}
+.timeline-content{background:var(--glass);border:1px solid var(--glass-border);border-radius:18px;padding:25px;max-width:380px;backdrop-filter:blur(20px);transition:var(--transition);position:relative;}
+.timeline-content:hover{transform:translateY(-4px);border-color:var(--primary);box-shadow:var(--shadow-glow);}
+.timeline-item:nth-child(even) .timeline-content{margin-left:35px;}
+.timeline-item:nth-child(odd) .timeline-content{margin-right:35px;}
+.timeline-year{display:inline-block;padding:5px 14px;background:var(--gold-gradient);color:var(--dark);font-size:0.75rem;font-weight:700;border-radius:50px;margin-bottom:12px;}
+.timeline-title{font-family:'Playfair Display',serif;font-size:1.3rem;font-weight:700;margin-bottom:8px;}
+.timeline-built{font-size:0.8rem;color:var(--primary);margin-bottom:8px;display:flex;align-items:center;gap:6px;}
+.timeline-desc{font-size:0.85rem;color:rgba(255,255,255,0.7);line-height:1.6;margin-bottom:12px;}
+.timeline-badges{display:flex;flex-wrap:wrap;gap:6px;}
+.timeline-badge{padding:4px 10px;background:rgba(212,168,83,0.15);border:1px solid rgba(212,168,83,0.3);border-radius:50px;font-size:0.7rem;color:var(--primary);display:flex;align-items:center;gap:4px;}
+
+/* Map */
+.map-section{background:var(--dark);padding:80px 5%;}
+.map-container{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1.2fr;gap:40px;align-items:start;}
+.map-visual{position:relative;background:var(--dark-light);border-radius:20px;padding:30px;border:1px solid var(--glass-border);}
+.map-svg{width:100%;height:auto;}
+.map-location{cursor:pointer;transition:var(--transition);}
+.map-location:hover .map-dot{r:10;fill:var(--primary);}
+.map-dot{fill:var(--primary);transition:var(--transition);animation:pulse-dot 2s ease-in-out infinite;}
+@keyframes pulse-dot{0%,100%{opacity:1;}50%{opacity:0.6;}}
+.map-label{font-size:10px;fill:var(--light);font-family:'Poppins',sans-serif;font-weight:500;pointer-events:none;}
+.map-info{background:var(--glass);border:1px solid var(--glass-border);border-radius:20px;padding:30px;backdrop-filter:blur(20px);min-height:450px;transition:var(--transition);}
+.map-info-header{display:flex;align-items:center;gap:12px;margin-bottom:20px;padding-bottom:16px;border-bottom:1px solid var(--glass-border);}
+.map-info-icon{width:50px;height:50px;background:var(--gold-gradient);border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:1.3rem;color:var(--dark);}
+.map-info-title{font-family:'Playfair Display',serif;font-size:1.5rem;font-weight:700;}
+.map-info-province{font-size:0.85rem;color:var(--primary);}
+.map-info-section{margin-bottom:20px;}
+.map-info-section h4{font-size:0.8rem;text-transform:uppercase;letter-spacing:2px;color:var(--primary);margin-bottom:8px;display:flex;align-items:center;gap:6px;}
+.map-info-section p{font-size:0.9rem;color:rgba(255,255,255,0.7);line-height:1.6;}
+.map-info-tips{background:rgba(27,77,62,0.3);border-radius:14px;padding:16px;margin-top:16px;}
+.map-info-tips h4{color:var(--secondary);margin-bottom:10px;font-size:0.85rem;}
+.map-info-tips ul{list-style:none;}
+.map-info-tips li{padding:5px 0;font-size:0.85rem;color:rgba(255,255,255,0.7);display:flex;align-items:flex-start;gap:8px;}
+.map-info-tips li i{color:var(--primary);margin-top:2px;font-size:0.7rem;}
+.map-placeholder{text-align:center;padding:60px 20px;color:rgba(255,255,255,0.4);}
+.map-placeholder i{font-size:3.5rem;margin-bottom:15px;color:var(--primary);opacity:0.5;}
+.map-placeholder h3{font-family:'Playfair Display',serif;font-size:1.3rem;margin-bottom:8px;}
+
+/* Gallery - CSS gradient tiles instead of images */
+.gallery{background:var(--dark-light);}
+.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:12px;max-width:1300px;margin:0 auto;}
+.gallery-item{position:relative;border-radius:14px;overflow:hidden;cursor:pointer;background:linear-gradient(135deg,#1a2332 0%,#0f1729 100%);border:1px solid var(--glass-border);display:flex;align-items:center;justify-content:center;transition:var(--transition);}
+.gallery-item:nth-child(1){grid-column:span 2;grid-row:span 2;}
+.gallery-item:nth-child(4){grid-column:span 2;}
+.gallery-item:nth-child(6){grid-row:span 2;}
+.gallery-item:nth-child(8){grid-column:span 2;}
+.gallery-item:hover{border-color:var(--primary);transform:scale(1.02);}
+.gallery-icon{font-size:3rem;color:rgba(212,168,83,0.3);transition:var(--transition);}
+.gallery-item:hover .gallery-icon{color:rgba(212,168,83,0.6);transform:scale(1.2);}
+.gallery-overlay{position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(15,23,41,0.9) 100%);display:flex;align-items:flex-end;padding:16px;opacity:0;transition:var(--transition);}
+.gallery-item:hover .gallery-overlay{opacity:1;}
+.gallery-overlay-content h4{font-family:'Playfair Display',serif;font-size:1rem;margin-bottom:4px;}
+.gallery-overlay-content p{font-size:0.75rem;color:rgba(255,255,255,0.7);}
+.gallery-overlay-icon{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%) scale(0);width:50px;height:50px;background:var(--gold-gradient);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--dark);font-size:1rem;transition:transform 0.4s cubic-bezier(0.34,1.56,0.64,1);}
+.gallery-item:hover .gallery-overlay-icon{transform:translate(-50%,-50%) scale(1);}
+.lightbox{position:fixed;inset:0;background:rgba(0,0,0,0.95);z-index:2000;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transition:var(--transition);}
+.lightbox.active{opacity:1;visibility:visible;}
+.lightbox-content{text-align:center;max-width:90%;}
+.lightbox-content i{font-size:5rem;color:var(--primary);margin-bottom:20px;}
+.lightbox-content h3{font-family:'Playfair Display',serif;font-size:2rem;color:#fff;margin-bottom:10px;}
+.lightbox-content p{color:rgba(255,255,255,0.7);}
+.lightbox-close{position:absolute;top:25px;right:25px;background:var(--glass);border:1px solid var(--glass-border);color:var(--light);width:45px;height:45px;border-radius:50%;cursor:pointer;font-size:1.1rem;display:flex;align-items:center;justify-content:center;transition:var(--transition);backdrop-filter:blur(10px);}
+.lightbox-close:hover{background:var(--primary);color:var(--dark);}
+.lightbox-nav{position:absolute;top:50%;transform:translateY(-50%);background:var(--glass);border:1px solid var(--glass-border);color:var(--light);width:45px;height:45px;border-radius:50%;cursor:pointer;font-size:1.1rem;display:flex;align-items:center;justify-content:center;transition:var(--transition);backdrop-filter:blur(10px);}
+.lightbox-nav:hover{background:var(--primary);color:var(--dark);}
+.lightbox-prev{left:25px;}.lightbox-next{right:25px;}
+
+/* About */
+.about{background:linear-gradient(180deg,var(--dark) 0%,var(--dark-light) 100%);}
+.about-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:1100px;margin:0 auto;}
+.about-card{background:var(--glass);border:1px solid var(--glass-border);border-radius:20px;padding:30px 25px;text-align:center;transition:var(--transition);backdrop-filter:blur(20px);position:relative;overflow:hidden;}
+.about-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--gold-gradient);transform:scaleX(0);transition:transform 0.4s ease;}
+.about-card:hover::before{transform:scaleX(1);}
+.about-card:hover{transform:translateY(-6px);border-color:var(--primary);box-shadow:var(--shadow-glow);}
+.about-card-icon{width:60px;height:60px;background:var(--gold-gradient);border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;color:var(--dark);margin:0 auto 16px;transition:var(--transition);}
+.about-card:hover .about-card-icon{transform:scale(1.1);}
+.about-card h3{font-family:'Playfair Display',serif;font-size:1.15rem;font-weight:700;margin-bottom:10px;}
+.about-card p{font-size:0.85rem;color:rgba(255,255,255,0.65);line-height:1.6;}
+.about-card:nth-child(4){grid-column:1;}.about-card:nth-child(5){grid-column:2;}.about-card:nth-child(6){grid-column:3;}.about-card:nth-child(7){grid-column:2;}
+
+/* Contact */
+.contact{background:var(--dark-light);position:relative;overflow:hidden;}
+.contact-container{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1.2fr;gap:50px;align-items:start;}
+.contact-info h3{font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:700;margin-bottom:16px;}
+.contact-info>p{font-size:0.95rem;color:rgba(255,255,255,0.6);line-height:1.7;margin-bottom:35px;}
+.contact-details{margin-bottom:35px;}
+.contact-detail{display:flex;align-items:flex-start;gap:16px;margin-bottom:20px;}
+.contact-detail-icon{width:45px;height:45px;min-width:45px;background:var(--glass);border:1px solid var(--glass-border);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1rem;color:var(--primary);transition:var(--transition);}
+.contact-detail:hover .contact-detail-icon{background:var(--primary);color:var(--dark);}
+.contact-detail h4{font-size:0.95rem;font-weight:600;margin-bottom:4px;}
+.contact-detail p{font-size:0.85rem;color:rgba(255,255,255,0.6);}
+.social-links{display:flex;gap:12px;}
+.social-link{width:42px;height:42px;background:var(--glass);border:1px solid var(--glass-border);border-radius:12px;display:flex;align-items:center;justify-content:center;color:var(--light);font-size:1rem;text-decoration:none;transition:var(--transition);backdrop-filter:blur(10px);}
+.social-link:hover{background:var(--primary);color:var(--dark);transform:translateY(-3px);}
+.contact-form{background:var(--glass);border:1px solid var(--glass-border);border-radius:20px;padding:30px;backdrop-filter:blur(20px);}
+.form-group{margin-bottom:20px;}
+.form-group label{display:block;font-size:0.8rem;font-weight:500;margin-bottom:8px;color:rgba(255,255,255,0.8);}
+.form-group input,.form-group textarea,.form-group select{width:100%;padding:12px 16px;background:rgba(255,255,255,0.05);border:1px solid var(--glass-border);border-radius:12px;color:var(--light);font-family:'Poppins',sans-serif;font-size:0.9rem;transition:var(--transition);outline:none;}
+.form-group input:focus,.form-group textarea:focus,.form-group select:focus{border-color:var(--primary);background:rgba(255,255,255,0.08);box-shadow:0 0 15px rgba(212,168,83,0.1);}
+.form-group input::placeholder,.form-group textarea::placeholder{color:rgba(255,255,255,0.3);}
+.form-group textarea{min-height:100px;resize:vertical;}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+.btn-submit{width:100%;padding:15px;background:var(--gold-gradient);color:var(--dark);border:none;border-radius:12px;font-family:'Poppins',sans-serif;font-size:0.95rem;font-weight:600;cursor:pointer;transition:var(--transition);display:flex;align-items:center;justify-content:center;gap:8px;}
+.btn-submit:hover{transform:translateY(-2px);box-shadow:var(--shadow-glow);}
+.newsletter{margin-top:25px;padding-top:25px;border-top:1px solid var(--glass-border);}
+.newsletter h4{font-size:0.95rem;margin-bottom:12px;display:flex;align-items:center;gap:8px;}
+.newsletter-form{display:flex;gap:8px;}
+.newsletter-form input{flex:1;padding:12px 16px;background:rgba(255,255,255,0.05);border:1px solid var(--glass-border);border-radius:12px;color:var(--light);font-family:'Poppins',sans-serif;font-size:0.85rem;outline:none;transition:var(--transition);}
+.newsletter-form input:focus{border-color:var(--primary);}
+.newsletter-form button{padding:12px 20px;background:var(--secondary);color:white;border:none;border-radius:12px;font-family:'Poppins',sans-serif;font-weight:600;cursor:pointer;transition:var(--transition);white-space:nowrap;}
+.newsletter-form button:hover{background:var(--primary);color:var(--dark);}
+
+/* Weather */
+.weather-section{background:var(--dark);padding:50px 5%;}
+.weather-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;max-width:1100px;margin:0 auto;}
+.weather-card{background:var(--glass);border:1px solid var(--glass-border);border-radius:18px;padding:20px;text-align:center;backdrop-filter:blur(20px);transition:var(--transition);}
+.weather-card:hover{transform:translateY(-4px);border-color:var(--primary);}
+.weather-city{font-size:0.85rem;font-weight:600;margin-bottom:8px;color:var(--primary);}
+.weather-icon{font-size:2.2rem;margin:8px 0;color:var(--primary);}
+.weather-temp{font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:700;margin-bottom:4px;}
+.weather-desc{font-size:0.75rem;color:rgba(255,255,255,0.6);}
+
+/* Floating */
+.floating-book{position:fixed;bottom:25px;right:25px;z-index:999;padding:14px 24px;background:var(--gold-gradient);color:var(--dark);text-decoration:none;font-weight:600;font-size:0.9rem;border-radius:50px;display:flex;align-items:center;gap:8px;box-shadow:var(--shadow-glow);transition:var(--transition);animation:float 3s ease-in-out infinite;}
+.floating-book:hover{transform:translateY(-4px) scale(1.05);box-shadow:0 15px 40px rgba(212,168,83,0.5);}
+@keyframes float{0%,100%{transform:translateY(0);}50%{transform:translateY(-8px);}}
+.back-to-top{position:fixed;bottom:85px;right:25px;z-index:999;width:45px;height:45px;background:var(--glass);border:1px solid var(--glass-border);border-radius:50%;color:var(--light);font-size:1.1rem;cursor:pointer;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transform:translateY(20px);transition:var(--transition);backdrop-filter:blur(10px);}
+.back-to-top.visible{opacity:1;visibility:visible;transform:translateY(0);}
+.back-to-top:hover{background:var(--primary);color:var(--dark);transform:translateY(-3px);}
+
+/* Footer */
+.footer{background:var(--dark);border-top:1px solid var(--glass-border);padding:50px 5% 25px;}
+.footer-content{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;margin-bottom:35px;}
+.footer-brand h3{font-family:'Playfair Display',serif;font-size:1.3rem;background:var(--gold-gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:12px;}
+.footer-brand p{font-size:0.85rem;color:rgba(255,255,255,0.5);line-height:1.7;}
+.footer-links h4{font-size:0.95rem;font-weight:600;margin-bottom:16px;color:var(--primary);}
+.footer-links ul{list-style:none;}.footer-links li{margin-bottom:10px;}
+.footer-links a{color:rgba(255,255,255,0.5);text-decoration:none;font-size:0.85rem;transition:var(--transition);display:flex;align-items:center;gap:6px;}
+.footer-links a:hover{color:var(--primary);padding-left:4px;}
+.footer-bottom{text-align:center;padding-top:25px;border-top:1px solid var(--glass-border);font-size:0.8rem;color:rgba(255,255,255,0.4);}
+
+/* Scroll Reveal */
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 0.7s ease,transform 0.7s ease;}
+.reveal.active{opacity:1;transform:translateY(0);}
+.reveal-delay-1{transition-delay:0.1s;}.reveal-delay-2{transition-delay:0.2s;}.reveal-delay-3{transition-delay:0.3s;}.reveal-delay-4{transition-delay:0.4s;}
+
+/* Responsive */
+@media(max-width:1024px){
+.map-container,.contact-container{grid-template-columns:1fr;}
+.gallery-grid{grid-template-columns:repeat(2,1fr);}
+.gallery-item:nth-child(1){grid-column:span 2;grid-row:span 2;}
+.gallery-item:nth-child(4){grid-column:span 1;}
+.gallery-item:nth-child(6){grid-row:span 1;}
+.gallery-item:nth-child(8){grid-column:span 2;}
+.about-grid{grid-template-columns:repeat(2,1fr);}
+.about-card:nth-child(4),.about-card:nth-child(5),.about-card:nth-child(6),.about-card:nth-child(7){grid-column:span 1;}
+.footer-content{grid-template-columns:repeat(2,1fr);}
+.timeline::before{left:20px;}
+.timeline-item,.timeline-item:nth-child(even){justify-content:flex-start;padding-right:0;padding-left:55px;}
+.timeline-dot{left:20px;transform:translateX(-50%);}
+.timeline-item:nth-child(even) .timeline-content,.timeline-item:nth-child(odd) .timeline-content{margin-left:0;margin-right:0;max-width:100%;}
+}
+@media(max-width:768px){
+.nav-links{display:none;}.mobile-menu-btn{display:flex;}
+.hero-stats{gap:20px;padding:12px 20px;}.hero-stat-number{font-size:1.4rem;}
+.destinations-grid{grid-template-columns:1fr;}
+.gallery-grid{grid-template-columns:1fr;}
+.gallery-item,.gallery-item:nth-child(1),.gallery-item:nth-child(4),.gallery-item:nth-child(6),.gallery-item:nth-child(8){grid-column:span 1;grid-row:span 1;}
+.about-grid{grid-template-columns:1fr;}
+.about-card:nth-child(4),.about-card:nth-child(5),.about-card:nth-child(6),.about-card:nth-child(7){grid-column:span 1;}
+.form-row{grid-template-columns:1fr;}
+.footer-content{grid-template-columns:1fr;text-align:center;gap:25px;}
+.floating-book{padding:12px 18px;font-size:0.8rem;bottom:18px;right:18px;}
+.back-to-top{bottom:75px;right:18px;}section{padding:60px 5%;}
+.lightbox-nav{display:none;}
+}
+@media(max-width:480px){
+.hero-stats{display:none;}.hero-title{font-size:2rem;}.section-title{font-size:1.6rem;}
+.newsletter-form{flex-direction:column;}
+}
+</style>
+<base target="_blank">
+</head>
+<body>
+<!-- Navigation -->
+<nav class="navbar" id="navbar">
+<a href="#home" class="nav-logo"><i class="fas fa-compass"></i> Travel to Sri Lanka</a>
+<ul class="nav-links">
+<li><a href="#home">Home</a></li>
+<li><a href="#destinations">Destinations</a></li>
+<li><a href="#historical">Historical</a></li>
+<li><a href="#map">Map</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+<div class="nav-actions">
+<button class="theme-toggle" id="themeToggle" aria-label="Toggle theme"><i class="fas fa-moon"></i></button>
+<button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu"><i class="fas fa-bars"></i></button>
+</div>
+</nav>
+
+<div class="mobile-nav-overlay" id="mobileNavOverlay"></div>
+<div class="mobile-nav" id="mobileNav">
+<button class="mobile-nav-close" id="mobileNavClose"><i class="fas fa-times"></i></button>
+<ul>
+<li><a href="#home" class="mobile-nav-link"><i class="fas fa-home"></i> Home</a></li>
+<li><a href="#destinations" class="mobile-nav-link"><i class="fas fa-map-marker-alt"></i> Destinations</a></li>
+<li><a href="#historical" class="mobile-nav-link"><i class="fas fa-landmark"></i> Historical Places</a></li>
+<li><a href="#map" class="mobile-nav-link"><i class="fas fa-map"></i> Travel Map</a></li>
+<li><a href="#gallery" class="mobile-nav-link"><i class="fas fa-images"></i> Gallery</a></li>
+<li><a href="#about" class="mobile-nav-link"><i class="fas fa-info-circle"></i> About Sri Lanka</a></li>
+<li><a href="#contact" class="mobile-nav-link"><i class="fas fa-envelope"></i> Contact</a></li>
+</ul>
+</div>
+
+<!-- Hero Section - NO external images, pure CSS -->
+<section class="hero" id="home">
+<div class="hero-overlay"></div>
+<div class="hero-content">
+<div class="hero-badge"><i class="fas fa-star"></i> Explore the Pearl of the Indian Ocean</div>
+<h1 class="hero-title">Discover the <span class="highlight">Beauty</span> of Sri Lanka</h1>
+<p class="hero-subtitle">A Paradise of Nature, History, Culture, and Adventure</p>
+<a href="#destinations" class="hero-cta">Explore Now <i class="fas fa-arrow-right"></i></a>
+</div>
+<div class="hero-stats">
+<div class="hero-stat"><div class="hero-stat-number" data-count="8">0</div><div class="hero-stat-label">UNESCO Sites</div></div>
+<div class="hero-stat"><div class="hero-stat-number" data-count="1340">0</div><div class="hero-stat-label">Km Coastline</div></div>
+<div class="hero-stat"><div class="hero-stat-number" data-count="26">0</div><div class="hero-stat-label">National Parks</div></div>
+<div class="hero-stat"><div class="hero-stat-number" data-count="2500">0</div><div class="hero-stat-label">Years History</div></div>
+</div>
+<div class="hero-scroll"><i class="fas fa-chevron-down"></i></div>
+</section>
+
+<!-- Destinations Section - NO external images -->
+<section class="destinations" id="destinations">
+<div class="section-header reveal">
+<span class="section-label">Top Destinations</span>
+<h2 class="section-title">Explore <span class="highlight">Magical</span> Places</h2>
+<p class="section-desc">From ancient rock fortresses to pristine beaches, discover the diverse wonders that make Sri Lanka a traveler's paradise.</p>
+</div>
+<div class="destinations-grid">
+<div class="destination-card reveal reveal-delay-1">
+<div class="destination-bg"><i class="fas fa-mountain"></i></div>
+<div class="destination-content">
+<div class="destination-icon"><i class="fas fa-mountain"></i></div>
+<h3 class="destination-name">Sigiriya</h3>
+<div class="destination-province"><i class="fas fa-map-pin"></i> Central Province</div>
+<p class="destination-desc">The iconic Lion Rock fortress, a UNESCO World Heritage site rising 200 meters above the jungle, featuring ancient frescoes and stunning panoramic views.</p>
+<div class="destination-season"><i class="fas fa-sun"></i> Best: January to April</div>
+</div>
+</div>
+<div class="destination-card reveal reveal-delay-2">
+<div class="destination-bg"><i class="fas fa-train"></i></div>
+<div class="destination-content">
+<div class="destination-icon"><i class="fas fa-train"></i></div>
+<h3 class="destination-name">Ella</h3>
+<div class="destination-province"><i class="fas fa-map-pin"></i> Uva Province</div>
+<p class="destination-desc">A charming hill country town famous for its scenic train rides, Nine Arches Bridge, Little Adam's Peak, and lush tea plantations.</p>
+<div class="destination-season"><i class="fas fa-sun"></i> Best: December to March</div>
+</div>
+</div>
+<div class="destination-card reveal reveal-delay-3">
+<div class="destination-bg"><i class="fas fa-gopuram"></i></div>
+<div class="destination-content">
+<div class="destination-icon"><i class="fas fa-gopuram"></i></div>
+<h3 class="destination-name">Kandy</h3>
+<div class="destination-province"><i class="fas fa-map-pin"></i> Central Province</div>
+<p class="destination-desc">The cultural capital home to the sacred Temple of the Tooth Relic, surrounded by misty mountains and the beautiful Kandy Lake.</p>
+<div class="destination-season"><i class="fas fa-sun"></i> Best: December to April</div>
+</div>
+</div>
+<div class="destination-card reveal reveal-delay-4">
+<div class="destination-bg"><i class="fas fa-fort-awesome"></i></div>
+<div class="destination-content">
+<div class="destination-icon"><i class="fas fa-fort-awesome"></i></div>
+<h3 class="destination-name">Galle Fort</h3>
+<div class="destination-province"><i class="fas fa-map-pin"></i> Southern Province</div>
+<p class="destination-desc">A 16th-century Dutch colonial fort with cobblestone streets, boutique hotels, art galleries, and stunning ocean views.</p>
+<div class="destination-season"><i class="fas fa-sun"></i> Best: November to April</div>
+</div>
+</div>
+<div class="destination-card reveal reveal-delay-1">
+<div class="destination-bg"><i class="fas fa-water"></i></div>
+<div class="destination-content">
+<div class="destination-icon"><i class="fas fa-water"></i></div>
+<h3 class="destination-name">Mirissa</h3>
+<div class="destination-province"><i class="fas fa-map-pin"></i> Southern Province</div>
+<p class="destination-desc">A tropical beach paradise known for whale watching, surfing, and golden sunsets over the Indian Ocean.</p>
+<div class="destination-season"><i class="fas fa-sun"></i> Best: November to April</div>
+</div>
+</div>
+<div class="destination-card reveal reveal-delay-2">
+<div class="destination-bg"><i class="fas fa-leaf"></i></div>
+<div class="destination-content">
+<div class="destination-icon"><i class="fas fa-leaf"></i></div>
+<h3 class="destination-name">Nuwara Eliya</h3>
+<div class="destination-province"><i class="fas fa-map-pin"></i> Central Province</div>
+<p class="destination-desc">Known as "Little England," this hill station features emerald tea estates, cool climate, and colonial architecture.</p>
+<div class="destination-season"><i class="fas fa-sun"></i> Best: February to April</div>
+</div>
+</div>
+<div class="destination-card reveal reveal-delay-3">
+<div class="destination-bg"><i class="fas fa-place-of-worship"></i></div>
+<div class="destination-content">
+<div class="destination-icon"><i class="fas fa-place-of-worship"></i></div>
+<h3 class="destination-name">Jaffna</h3>
+<div class="destination-province"><i class="fas fa-map-pin"></i> Northern Province</div>
+<p class="destination-desc">A vibrant Tamil cultural hub with colorful Hindu temples, unique cuisine, and untouched beaches in the far north.</p>
+<div class="destination-season"><i class="fas fa-sun"></i> Best: May to September</div>
+</div>
+</div>
+<div class="destination-card reveal reveal-delay-4">
+<div class="destination-bg"><i class="fas fa-dharmachakra"></i></div>
+<div class="destination-content">
+<div class="destination-icon"><i class="fas fa-dharmachakra"></i></div>
+<h3 class="destination-name">Anuradhapura</h3>
+<div class="destination-province"><i class="fas fa-map-pin"></i> North Central Province</div>
+<p class="destination-desc">The ancient capital with sacred Bodhi trees, massive dagobas, and ruins of one of history's greatest civilizations.</p>
+<div class="destination-season"><i class="fas fa-sun"></i> Best: January to March</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Historical Places Section -->
+<section class="historical" id="historical">
+<div class="section-header reveal">
+<span class="section-label">Ancient Heritage</span>
+<h2 class="section-title"><span class="highlight">Historical</span> Treasures</h2>
+<p class="section-desc">Journey through 2,500 years of civilization, from ancient kingdoms to sacred temples that shaped the island's soul.</p>
+</div>
+<div class="timeline">
+<div class="timeline-item reveal">
+<div class="timeline-dot"></div>
+<div class="timeline-content">
+<span class="timeline-year">5th Century CE</span>
+<h3 class="timeline-title">Sigiriya Rock Fortress</h3>
+<div class="timeline-built"><i class="fas fa-user"></i> Built by King Kashyapa I</div>
+<p class="timeline-desc">An ancient rock fortress and palace complex built atop a massive 200-meter column of rock. Features world-renowned frescoes, mirror walls with ancient graffiti, and sophisticated hydraulic engineering.</p>
+<div class="timeline-badges">
+<span class="timeline-badge"><i class="fas fa-globe"></i> UNESCO World Heritage</span>
+<span class="timeline-badge"><i class="fas fa-palette"></i> Frescoes</span>
+<span class="timeline-badge"><i class="fas fa-crown"></i> Royal Palace</span>
+</div>
+</div>
+</div>
+<div class="timeline-item reveal reveal-delay-2">
+<div class="timeline-dot"></div>
+<div class="timeline-content">
+<span class="timeline-year">4th Century CE</span>
+<h3 class="timeline-title">Temple of the Tooth</h3>
+<div class="timeline-built"><i class="fas fa-user"></i> Built by King Kirthi Sri Meghavarna</div>
+<p class="timeline-desc">The most sacred Buddhist temple in Sri Lanka, housing the relic of the tooth of Buddha. The temple complex features stunning Kandyan architecture and hosts the grand Esala Perahera festival.</p>
+<div class="timeline-badges">
+<span class="timeline-badge"><i class="fas fa-globe"></i> UNESCO World Heritage</span>
+<span class="timeline-badge"><i class="fas fa-pray"></i> Sacred Relic</span>
+<span class="timeline-badge"><i class="fas fa-drum"></i> Esala Perahera</span>
+</div>
+</div>
+</div>
+<div class="timeline-item reveal">
+<div class="timeline-dot"></div>
+<div class="timeline-content">
+<span class="timeline-year">4th Century BCE</span>
+<h3 class="timeline-title">Anuradhapura Kingdom</h3>
+<div class="timeline-built"><i class="fas fa-user"></i> Founded by King Pandukabhaya</div>
+<p class="timeline-desc">The first capital of Sri Lanka and one of the oldest continuously inhabited cities in the world. Home to the sacred Sri Maha Bodhi tree, the oldest historically documented tree on Earth.</p>
+<div class="timeline-badges">
+<span class="timeline-badge"><i class="fas fa-globe"></i> UNESCO World Heritage</span>
+<span class="timeline-badge"><i class="fas fa-tree"></i> Sacred Bodhi</span>
+<span class="timeline-badge"><i class="fas fa-monument"></i> Ancient Capital</span>
+</div>
+</div>
+</div>
+<div class="timeline-item reveal reveal-delay-2">
+<div class="timeline-dot"></div>
+<div class="timeline-content">
+<span class="timeline-year">11th Century CE</span>
+<h3 class="timeline-title">Polonnaruwa</h3>
+<div class="timeline-built"><i class="fas fa-user"></i> Built by King Vijayabahu I</div>
+<p class="timeline-desc">The second most ancient kingdom, showcasing the island's golden age of irrigation and architecture. Famous for the Gal Viharaya rock temple with its magnificent Buddha statues carved from granite.</p>
+<div class="timeline-badges">
+<span class="timeline-badge"><i class="fas fa-globe"></i> UNESCO World Heritage</span>
+<span class="timeline-badge"><i class="fas fa-water"></i> Irrigation</span>
+<span class="timeline-badge"><i class="fas fa-praying-hands"></i> Buddha Statues</span>
+</div>
+</div>
+</div>
+<div class="timeline-item reveal">
+<div class="timeline-dot"></div>
+<div class="timeline-content">
+<span class="timeline-year">1st Century BCE</span>
+<h3 class="timeline-title">Dambulla Cave Temple</h3>
+<div class="timeline-built"><i class="fas fa-user"></i> Built by King Valagamba</div>
+<p class="timeline-desc">The largest and best-preserved cave temple complex in Sri Lanka, featuring over 150 Buddha statues and stunning murals covering 2,100 square meters of cave walls and ceilings.</p>
+<div class="timeline-badges">
+<span class="timeline-badge"><i class="fas fa-globe"></i> UNESCO World Heritage</span>
+<span class="timeline-badge"><i class="fas fa-paint-brush"></i> Murals</span>
+<span class="timeline-badge"><i class="fas fa-cave"></i> 5 Caves</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Map Section -->
+<section class="map-section" id="map">
+<div class="section-header reveal">
+<span class="section-label">Interactive Guide</span>
+<h2 class="section-title">Sri Lanka <span class="highlight">Travel Map</span></h2>
+<p class="section-desc">Click on any location to discover its history, travel tips, and hidden gems.</p>
+</div>
+<div class="map-container">
+<div class="map-visual reveal">
+<svg class="map-svg" viewBox="0 0 400 600" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="mapGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" style="stop-color:#1B4D3E;stop-opacity:0.3"/>
+<stop offset="100%" style="stop-color:#2D6A4F;stop-opacity:0.2"/>
+</linearGradient>
+<filter id="glow">
+<feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+<feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+</defs>
+<path d="M120,50 Q160,30 200,45 Q240,35 280,55 Q300,80 290,110 Q310,140 295,170 Q305,200 285,230 Q295,260 275,290 Q285,320 265,350 Q275,380 255,410 Q265,440 245,470 Q255,500 235,530 Q225,560 200,580 Q175,560 165,530 Q145,500 155,470 Q135,440 145,410 Q125,380 135,350 Q115,320 125,290 Q105,260 115,230 Q95,200 105,170 Q85,140 95,110 Q85,80 105,55 Q110,52 120,50Z" fill="url(#mapGrad)" stroke="rgba(212,168,83,0.3)" stroke-width="1.5"/>
+<path d="M120,50 Q160,30 200,45 Q240,35 280,55 Q300,80 290,110 Q310,140 295,170 Q305,200 285,230 Q295,260 275,290 Q285,320 265,350 Q275,380 255,410 Q265,440 245,470 Q255,500 235,530 Q225,560 200,580 Q175,560 165,530 Q145,500 155,470 Q135,440 145,410 Q125,380 135,350 Q115,320 125,290 Q105,260 115,230 Q95,200 105,170 Q85,140 95,110 Q85,80 105,55 Q110,52 120,50Z" fill="none" stroke="rgba(212,168,83,0.15)" stroke-width="0.5" stroke-dasharray="5,5"/>
+
+<g class="map-location" data-place="jaffna">
+<circle class="map-dot" cx="170" cy="65" r="6" filter="url(#glow)"/>
+<text class="map-label" x="170" y="55" text-anchor="middle">Jaffna</text>
+</g>
+<g class="map-location" data-place="anuradhapura">
+<circle class="map-dot" cx="165" cy="140" r="6" filter="url(#glow)"/>
+<text class="map-label" x="165" y="130" text-anchor="middle">Anuradhapura</text>
+</g>
+<g class="map-location" data-place="sigiriya">
+<circle class="map-dot" cx="180" cy="185" r="6" filter="url(#glow)"/>
+<text class="map-label" x="180" y="175" text-anchor="middle">Sigiriya</text>
+</g>
+<g class="map-location" data-place="kandy">
+<circle class="map-dot" cx="195" cy="240" r="6" filter="url(#glow)"/>
+<text class="map-label" x="195" y="230" text-anchor="middle">Kandy</text>
+</g>
+<g class="map-location" data-place="nuwara-eliya">
+<circle class="map-dot" cx="205" cy="275" r="6" filter="url(#glow)"/>
+<text class="map-label" x="205" y="265" text-anchor="middle">Nuwara Eliya</text>
+</g>
+<g class="map-location" data-place="ella">
+<circle class="map-dot" cx="225" cy="310" r="6" filter="url(#glow)"/>
+<text class="map-label" x="225" y="300" text-anchor="middle">Ella</text>
+</g>
+<g class="map-location" data-place="galle">
+<circle class="map-dot" cx="185" cy="430" r="6" filter="url(#glow)"/>
+<text class="map-label" x="185" y="420" text-anchor="middle">Galle</text>
+</g>
+<g class="map-location" data-place="mirissa">
+<circle class="map-dot" cx="200" cy="455" r="6" filter="url(#glow)"/>
+<text class="map-label" x="200" y="445" text-anchor="middle">Mirissa</text>
+</g>
+<g class="map-location" data-place="colombo">
+<circle class="map-dot" cx="170" cy="380" r="6" filter="url(#glow)"/>
+<text class="map-label" x="170" y="370" text-anchor="middle">Colombo</text>
+</g>
+<g class="map-location" data-place="yala">
+<circle class="map-dot" cx="245" cy="490" r="6" filter="url(#glow)"/>
+<text class="map-label" x="245" y="480" text-anchor="middle">Yala</text>
+</g>
+</svg>
+</div>
+
+<div class="map-info reveal reveal-delay-2" id="mapInfo">
+<div class="map-placeholder">
+<i class="fas fa-map-marked-alt"></i>
+<h3>Explore Sri Lanka</h3>
+<p>Click on any location on the map to discover its secrets, history, and travel tips.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Gallery Section - NO external images, pure CSS/icons -->
+<section class="gallery" id="gallery">
+<div class="section-header reveal">
+<span class="section-label">Visual Journey</span>
+<h2 class="section-title">Photo <span class="highlight">Gallery</span></h2>
+<p class="section-desc">A visual feast of Sri Lanka's most breathtaking landscapes, wildlife, and cultural moments.</p>
+</div>
+<div class="gallery-grid">
+<div class="gallery-item reveal" data-index="0">
+<i class="gallery-icon fas fa-mountain"></i>
+<div class="gallery-overlay">
+<div class="gallery-overlay-content"><h4>Sigiriya Rock</h4><p>Ancient fortress in the sky</p></div>
+<div class="gallery-overlay-icon"><i class="fas fa-expand"></i></div>
+</div>
+</div>
+<div class="gallery-item reveal reveal-delay-1" data-index="1">
+<i class="gallery-icon fas fa-train"></i>
+<div class="gallery-overlay">
+<div class="gallery-overlay-content"><h4>Ella Train</h4><p>Scenic hill country ride</p></div>
+<div class="gallery-overlay-icon"><i class="fas fa-expand"></i></div>
+</div>
+</div>
+<div class="gallery-item reveal reveal-delay-2" data-index="2">
+<i class="gallery-icon fas fa-gopuram"></i>
+<div class="gallery-overlay">
+<div class="gallery-overlay-content"><h4>Kandy Temple</h4><p>Sacred Temple of the Tooth</p></div>
+<div class="gallery-overlay-icon"><i class="fas fa-expand"></i></div>
+</div>
+</div>
+<div class="gallery-item reveal reveal-delay-3" data-index="3">
+<i class="gallery-icon fas fa-fort-awesome"></i>
+<div class="gallery-overlay">
+<div class="gallery-overlay-content"><h4>Galle Fort</h4><p>Colonial Dutch architecture</p></div>
+<div class="gallery-overlay-icon"><i class="fas fa-expand"></i></div>
+</div>
+</div>
+<div class="gallery-item reveal" data-index="4">
+<i class="gallery-icon fas fa-water"></i>
+<div class="gallery-overlay">
+<div class="gallery-overlay-content"><h4>Mirissa Beach</h4><p>Golden sands and sunsets</p></div>
+<div class="gallery-overlay-icon"><i class="fas fa-expand"></i></div>
+</div>
+</div>
+<div class="gallery-item reveal reveal-delay-1" data-index="5">
+<i class="gallery-icon fas fa-leaf"></i>
+<div class="gallery-overlay">
+<div class="gallery-overlay-content"><h4>Tea Estates</h4><p>Emerald hills of Nuwara Eliya</p></div>
+<div class="gallery-overlay-icon"><i class="fas fa-expand"></i></div>
+</div>
+</div>
+<div class="gallery-item reveal reveal-delay-2" data-index="6">
+<i class="gallery-icon fas fa-paw"></i>
+<div class="gallery-overlay">
+<div class="gallery-overlay-content"><h4>Yala Safari</h4><p>Leopard spotting adventure</p></div>
+<div class="gallery-overlay-icon"><i class="fas fa-expand"></i></div>
+</div>
+</div>
+<div class="gallery-item reveal reveal-delay-3" data-index="7">
+<i class="gallery-icon fas fa-monument"></i>
+<div class="gallery-overlay">
+<div class="gallery-overlay-content"><h4>Ancient Ruins</h4><p>Polonnaruwa heritage site</p></div>
+<div class="gallery-overlay-icon"><i class="fas fa-expand"></i></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+<button class="lightbox-close" id="lightboxClose"><i class="fas fa-times"></i></button>
+<button class="lightbox-nav lightbox-prev" id="lightboxPrev"><i class="fas fa-chevron-left"></i></button>
+<button class="lightbox-nav lightbox-next" id="lightboxNext"><i class="fas fa-chevron-right"></i></button>
+<div class="lightbox-content" id="lightboxContent">
+<i class="fas fa-image"></i>
+<h3 id="lightboxTitle">Gallery Item</h3>
+<p id="lightboxDesc">Description</p>
+</div>
+</div>
+
+<!-- About Sri Lanka Section -->
+<section class="about" id="about">
+<div class="section-header reveal">
+<span class="section-label">Island Paradise</span>
+<h2 class="section-title">About <span class="highlight">Sri Lanka</span></h2>
+<p class="section-desc">Discover what makes this teardrop-shaped island one of the world's most captivating destinations.</p>
+</div>
+<div class="about-grid">
+<div class="about-card reveal reveal-delay-1">
+<div class="about-card-icon"><i class="fas fa-om"></i></div>
+<h3>Rich Culture</h3>
+<p>A vibrant tapestry of Buddhist, Hindu, Muslim, and Christian traditions woven together over 2,500 years of civilization.</p>
+</div>
+<div class="about-card reveal reveal-delay-2">
+<div class="about-card-icon"><i class="fas fa-paw"></i></div>
+<h3>Incredible Wildlife</h3>
+<p>Home to the world's highest density of leopards, Asian elephants, blue whales, and over 400 bird species.</p>
+</div>
+<div class="about-card reveal reveal-delay-3">
+<div class="about-card-icon"><i class="fas fa-utensils"></i></div>
+<h3>Exquisite Cuisine</h3>
+<p>From fiery curries and hoppers to fresh seafood and tropical fruits, a culinary adventure for every palate.</p>
+</div>
+<div class="about-card reveal reveal-delay-1">
+<div class="about-card-icon"><i class="fas fa-mug-hot"></i></div>
+<h3>Ceylon Tea</h3>
+<p>The birthplace of the world's finest tea, with lush emerald plantations stretching across misty hill country.</p>
+</div>
+<div class="about-card reveal reveal-delay-2">
+<div class="about-card-icon"><i class="fas fa-umbrella-beach"></i></div>
+<h3>Pristine Beaches</h3>
+<p>1,340 kilometers of coastline featuring golden sands, turquoise waters, and world-class surfing spots.</p>
+</div>
+<div class="about-card reveal reveal-delay-3">
+<div class="about-card-icon"><i class="fas fa-drum"></i></div>
+<h3>Colorful Festivals</h3>
+<p>Experience the grand Esala Perahera, Tamil Thai Pongal, and Sinhala New Year celebrations in all their glory.</p>
+</div>
+<div class="about-card reveal reveal-delay-1">
+<div class="about-card-icon"><i class="fas fa-heart"></i></div>
+<h3>Warm Hospitality</h3>
+<p>Sri Lankans are renowned for their genuine warmth, infectious smiles, and legendary hospitality towards visitors.</p>
+</div>
+</div>
+</section>
+
+<!-- Weather Section -->
+<section class="weather-section" id="weather">
+<div class="section-header reveal">
+<span class="section-label">Live Weather</span>
+<h2 class="section-title">Current <span class="highlight">Conditions</span></h2>
+<p class="section-desc">Real-time weather updates for Sri Lanka's major cities to help plan your perfect trip.</p>
+</div>
+<div class="weather-grid">
+<div class="weather-card reveal reveal-delay-1">
+<div class="weather-city">Colombo</div>
+<div class="weather-icon"><i class="fas fa-cloud-sun"></i></div>
+<div class="weather-temp">31&deg;C</div>
+<div class="weather-desc">Partly Cloudy</div>
+</div>
+<div class="weather-card reveal reveal-delay-2">
+<div class="weather-city">Kandy</div>
+<div class="weather-icon"><i class="fas fa-cloud-rain"></i></div>
+<div class="weather-temp">26&deg;C</div>
+<div class="weather-desc">Light Rain</div>
+</div>
+<div class="weather-card reveal reveal-delay-3">
+<div class="weather-city">Galle</div>
+<div class="weather-icon"><i class="fas fa-sun"></i></div>
+<div class="weather-temp">30&deg;C</div>
+<div class="weather-desc">Sunny</div>
+</div>
+<div class="weather-card reveal reveal-delay-1">
+<div class="weather-city">Nuwara Eliya</div>
+<div class="weather-icon"><i class="fas fa-cloud"></i></div>
+<div class="weather-temp">18&deg;C</div>
+<div class="weather-desc">Misty</div>
+</div>
+<div class="weather-card reveal reveal-delay-2">
+<div class="weather-city">Jaffna</div>
+<div class="weather-icon"><i class="fas fa-sun"></i></div>
+<div class="weather-temp">33&deg;C</div>
+<div class="weather-desc">Hot & Sunny</div>
+</div>
+<div class="weather-card reveal reveal-delay-3">
+<div class="weather-city">Trincomalee</div>
+<div class="weather-icon"><i class="fas fa-cloud-sun"></i></div>
+<div class="weather-temp">32&deg;C</div>
+<div class="weather-desc">Warm</div>
+</div>
+</div>
+</section>
+
+<!-- Contact Section -->
+<section class="contact" id="contact">
+<div class="section-header reveal">
+<span class="section-label">Get in Touch</span>
+<h2 class="section-title">Plan Your <span class="highlight">Journey</span></h2>
+<p class="section-desc">Let us help you create the perfect Sri Lankan adventure tailored to your dreams.</p>
+</div>
+<div class="contact-container">
+<div class="contact-info reveal">
+<h3>Start Your Adventure</h3>
+<p>Whether you're seeking ancient temples, wild safaris, or beach relaxation, our team is here to craft your unforgettable Sri Lankan experience.</p>
+<div class="contact-details">
+<div class="contact-detail">
+<div class="contact-detail-icon"><i class="fas fa-map-marker-alt"></i></div>
+<div><h4>Visit Us</h4><p>42 Galle Road, Colombo 03, Sri Lanka</p></div>
+</div>
+<div class="contact-detail">
+<div class="contact-detail-icon"><i class="fas fa-phone"></i></div>
+<div><h4>Call Us</h4><p>+94 11 234 5678</p></div>
+</div>
+<div class="contact-detail">
+<div class="contact-detail-icon"><i class="fas fa-envelope"></i></div>
+<div><h4>Email Us</h4><p>hello@traveltosrilanka.com</p></div>
+</div>
+<div class="contact-detail">
+<div class="contact-detail-icon"><i class="fas fa-clock"></i></div>
+<div><h4>Office Hours</h4><p>Mon - Sat: 9:00 AM - 6:00 PM</p></div>
+</div>
+</div>
+<div class="social-links">
+<a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+<a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+<a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+<a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+<a href="#" class="social-link" aria-label="TripAdvisor"><i class="fab fa-tripadvisor"></i></a>
+</div>
+</div>
+
+<div class="contact-form reveal reveal-delay-2">
+<form id="contactForm">
+<div class="form-row">
+<div class="form-group">
+<label for="firstName">First Name</label>
+<input type="text" id="firstName" name="firstName" placeholder="John" required>
+</div>
+<div class="form-group">
+<label for="lastName">Last Name</label>
+<input type="text" id="lastName" name="lastName" placeholder="Doe" required>
+</div>
+</div>
+<div class="form-group">
+<label for="email">Email Address</label>
+<input type="email" id="email" name="email" placeholder="john@example.com" required>
+</div>
+<div class="form-group">
+<label for="phone">Phone Number</label>
+<input type="tel" id="phone" name="phone" placeholder="+1 234 567 890">
+</div>
+<div class="form-group">
+<label for="interest">Travel Interest</label>
+<select id="interest" name="interest">
+<option value="">Select your interest</option>
+<option value="culture">Cultural & Historical</option>
+<option value="beach">Beach & Relaxation</option>
+<option value="wildlife">Wildlife & Nature</option>
+<option value="adventure">Adventure & Hiking</option>
+<option value="food">Food & Culinary</option>
+<option value="wellness">Wellness & Ayurveda</option>
+</select>
+</div>
+<div class="form-group">
+<label for="message">Your Message</label>
+<textarea id="message" name="message" placeholder="Tell us about your dream Sri Lankan adventure..."></textarea>
+</div>
+<button type="submit" class="btn-submit">Send Message <i class="fas fa-paper-plane"></i></button>
+</form>
+<div class="newsletter">
+<h4><i class="fas fa-envelope-open-text"></i> Subscribe to Our Newsletter</h4>
+<form class="newsletter-form" id="newsletterForm">
+<input type="email" placeholder="Enter your email" required>
+<button type="submit">Subscribe</button>
+</form>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+<div class="footer-content">
+<div class="footer-brand">
+<h3><i class="fas fa-compass"></i> Travel to Sri Lanka</h3>
+<p>Your gateway to the Pearl of the Indian Ocean. We curate unforgettable experiences that connect travelers with the authentic soul of Sri Lanka.</p>
+</div>
+<div class="footer-links">
+<h4>Explore</h4>
+<ul>
+<li><a href="#destinations"><i class="fas fa-chevron-right"></i> Destinations</a></li>
+<li><a href="#historical"><i class="fas fa-chevron-right"></i> Historical Sites</a></li>
+<li><a href="#gallery"><i class="fas fa-chevron-right"></i> Gallery</a></li>
+<li><a href="#about"><i class="fas fa-chevron-right"></i> About</a></li>
+</ul>
+</div>
+<div class="footer-links">
+<h4>Plan</h4>
+<ul>
+<li><a href="#"><i class="fas fa-chevron-right"></i> Travel Guide</a></li>
+<li><a href="#"><i class="fas fa-chevron-right"></i> Visa Info</a></li>
+<li><a href="#"><i class="fas fa-chevron-right"></i> Best Time to Visit</a></li>
+<li><a href="#"><i class="fas fa-chevron-right"></i> Travel Insurance</a></li>
+</ul>
+</div>
+<div class="footer-links">
+<h4>Company</h4>
+<ul>
+<li><a href="#"><i class="fas fa-chevron-right"></i> About Us</a></li>
+<li><a href="#"><i class="fas fa-chevron-right"></i> Our Team</a></li>
+<li><a href="#"><i class="fas fa-chevron-right"></i> Careers</a></li>
+<li><a href="#"><i class="fas fa-chevron-right"></i> Contact</a></li>
+</ul>
+</div>
+</div>
+<div class="footer-bottom">
+<p>&copy; 2025 Travel to Sri Lanka. All rights reserved. | Designed with <i class="fas fa-heart" style="color:var(--accent);"></i> for travelers worldwide.</p>
+</div>
+</footer>
+
+<!-- Floating Book Button -->
+<a href="#contact" class="floating-book"><i class="fas fa-calendar-check"></i> Book Now</a>
+
+<!-- Back to Top Button -->
+<button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+<script>
+// ============================================
+// NAVBAR SCROLL EFFECT
+// ============================================
+var navbar = document.getElementById('navbar');
+window.addEventListener('scroll', function() {
+    if (window.scrollY > 50) {
+        navbar.classList.add('scrolled');
+    } else {
+        navbar.classList.remove('scrolled');
+    }
+});
+
+// ============================================
+// MOBILE NAVIGATION
+// ============================================
+var mobileMenuBtn = document.getElementById('mobileMenuBtn');
+var mobileNav = document.getElementById('mobileNav');
+var mobileNavOverlay = document.getElementById('mobileNavOverlay');
+var mobileNavClose = document.getElementById('mobileNavClose');
+var mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+function openMobileNav() {
+    mobileNav.classList.add('active');
+    mobileNavOverlay.classList.add('active');
+    document.body.style.overflow = 'hidden';
+}
+
+function closeMobileNav() {
+    mobileNav.classList.remove('active');
+    mobileNavOverlay.classList.remove('active');
+    document.body.style.overflow = '';
+}
+
+mobileMenuBtn.addEventListener('click', openMobileNav);
+mobileNavClose.addEventListener('click', closeMobileNav);
+mobileNavOverlay.addEventListener('click', closeMobileNav);
+mobileNavLinks.forEach(function(link) {
+    link.addEventListener('click', closeMobileNav);
+});
+
+// ============================================
+// DARK/LIGHT MODE TOGGLE
+// ============================================
+var themeToggle = document.getElementById('themeToggle');
+var themeIcon = themeToggle.querySelector('i');
+
+function setTheme(theme) {
+    document.documentElement.setAttribute('data-theme', theme);
+    localStorage.setItem('theme', theme);
+    themeIcon.className = theme === 'light' ? 'fas fa-sun' : 'fas fa-moon';
+}
+
+var savedTheme = localStorage.getItem('theme') || 'dark';
+setTheme(savedTheme);
+
+themeToggle.addEventListener('click', function() {
+    var currentTheme = document.documentElement.getAttribute('data-theme');
+    setTheme(currentTheme === 'dark' ? 'light' : 'dark');
+});
+
+// ============================================
+// SCROLL REVEAL ANIMATION
+// ============================================
+var revealElements = document.querySelectorAll('.reveal');
+
+var revealObserver = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+        }
+    });
+}, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+revealElements.forEach(function(el) {
+    revealObserver.observe(el);
+});
+
+// ============================================
+// COUNTER ANIMATION
+// ============================================
+var counters = document.querySelectorAll('.hero-stat-number');
+var countersAnimated = false;
+
+function animateCounters() {
+    if (countersAnimated) return;
+    countersAnimated = true;
+
+    counters.forEach(function(counter) {
+        var target = parseInt(counter.getAttribute('data-count'));
+        var duration = 2000;
+        var start = performance.now();
+
+        function updateCounter(currentTime) {
+            var elapsed = currentTime - start;
+            var progress = Math.min(elapsed / duration, 1);
+            var easeOut = 1 - Math.pow(1 - progress, 3);
+            var current = Math.floor(easeOut * target);
+
+            if (target >= 1000) {
+                counter.textContent = (current / 1000).toFixed(1) + 'K+';
+            } else {
+                counter.textContent = current + '+';
+            }
+
+            if (progress < 1) {
+                requestAnimationFrame(updateCounter);
+            } else {
+                if (target >= 1000) {
+                    counter.textContent = (target / 1000).toFixed(1) + 'K+';
+                } else {
+                    counter.textContent = target + '+';
+                }
+            }
+        }
+
+        requestAnimationFrame(updateCounter);
+    });
+}
+
+var heroStats = document.querySelector('.hero-stats');
+if (heroStats) {
+    var statsObserver = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+            if (entry.isIntersecting) {
+                animateCounters();
+                statsObserver.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.5 });
+    statsObserver.observe(heroStats);
+}
+
+// ============================================
+// BACK TO TOP BUTTON
+// ============================================
+var backToTop = document.getElementById('backToTop');
+
+window.addEventListener('scroll', function() {
+    if (window.scrollY > 500) {
+        backToTop.classList.add('visible');
+    } else {
+        backToTop.classList.remove('visible');
+    }
+});
+
+backToTop.addEventListener('click', function() {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+// ============================================
+// INTERACTIVE MAP
+// ============================================
+var mapData = {
+    jaffna: {
+        name: 'Jaffna',
+        icon: 'fa-place-of-worship',
+        province: 'Northern Province',
+        history: 'The cultural heart of Tamil Sri Lanka, Jaffna was the capital of the ancient Jaffna Kingdom (1215-1619). The city features the magnificent Nallur Kandaswamy Kovil, Jaffna Fort built by the Portuguese in 1618, and the serene Keerimalai Springs.',
+        tips: [
+            'Best visited during the dry season (May-September)',
+            'Try authentic Jaffna crab curry and dosa',
+            'Visit Nallur Temple during festival season',
+            'Explore the islands of Nainativu and Delft',
+            'Respect local customs and dress modestly at temples'
+        ]
+    },
+    anuradhapura: {
+        name: 'Anuradhapura',
+        icon: 'fa-dharmachakra',
+        province: 'North Central Province',
+        history: 'Founded in the 4th century BCE, Anuradhapura was Sri Lanka's first capital for over a millennium. It is home to the sacred Sri Maha Bodhi tree, the oldest historically documented tree on Earth.',
+        tips: [
+            'Rent a bicycle to explore the vast ancient city',
+            'Visit early morning or late afternoon to avoid heat',
+            'Dress modestly - cover shoulders and knees',
+            'Don't miss the moonstone carvings at Mahasena Palace',
+            'Combine with Mihintale for a full spiritual experience'
+        ]
+    },
+    sigiriya: {
+        name: 'Sigiriya',
+        icon: 'fa-mountain',
+        province: 'Central Province',
+        history: 'Built by King Kashyapa I in the 5th century CE, this ancient rock fortress rises 200 meters above the jungle. It features the famous Sigiriya Frescoes, the Mirror Wall with ancient graffiti, and sophisticated water gardens that still function today.',
+        tips: [
+            'Climb early morning (6:30 AM) to avoid crowds and heat',
+            'Wear comfortable shoes with good grip',
+            'Bring water and sunscreen',
+            'Don't miss the museum at the entrance',
+            'Combine with Dambulla Cave Temple (20 min away)'
+        ]
+    },
+    kandy: {
+        name: 'Kandy',
+        icon: 'fa-gopuram',
+        province: 'Central Province',
+        history: 'The last capital of the ancient kings, Kandy is home to the Temple of the Tooth Relic (Sri Dalada Maligawa), which houses Buddha's sacred tooth. The city was declared a UNESCO World Heritage Site and hosts the spectacular Esala Perahera festival.',
+        tips: [
+            'Visit the Temple of the Tooth in the evening for rituals',
+            'Walk around Kandy Lake at sunset',
+            'Experience a traditional Kandyan dance performance',
+            'Visit the Royal Botanical Gardens in Peradeniya',
+            'Try Kandyan cuisine at a local restaurant'
+        ]
+    },
+    'nuwara-eliya': {
+        name: 'Nuwara Eliya',
+        icon: 'fa-leaf',
+        province: 'Central Province',
+        history: 'Known as "Little England," Nuwara Eliya was developed by British colonialists in the 19th century as a hill station. It sits at 1,868 meters above sea level and is surrounded by lush tea estates that produce the world's finest Ceylon tea.',
+        tips: [
+            'Visit a tea factory for a tasting tour',
+            'Explore Horton Plains National Park early morning',
+            'Pack warm clothing - it gets chilly!',
+            'Visit Victoria Park and Gregory Lake',
+            'Try strawberry picking at local farms'
+        ]
+    },
+    ella: {
+        name: 'Ella',
+        icon: 'fa-train',
+        province: 'Uva Province',
+        history: 'A small hill country village that has become one of Sri Lanka's most popular destinations. Famous for the scenic train ride from Kandy to Ella, the iconic Nine Arches Bridge, and stunning views of Ella Gap.',
+        tips: [
+            'Book the train from Kandy to Ella in advance',
+            'Hike to Little Adam's Peak for sunrise',
+            'Walk through tea plantations to Nine Arches Bridge',
+            'Visit Ravana Falls and Ravana Cave',
+            'Stay in a guesthouse with mountain views'
+        ]
+    },
+    galle: {
+        name: 'Galle',
+        icon: 'fa-fort-awesome',
+        province: 'Southern Province',
+        history: 'A fortified city built by the Portuguese in the 16th century and extensively fortified by the Dutch in the 17th century. The Galle Fort is a UNESCO World Heritage Site featuring colonial architecture, cobblestone streets, and the iconic lighthouse.',
+        tips: [
+            'Walk the fort walls at sunset',
+            'Explore art galleries and boutique shops',
+            'Try fresh seafood at a beachside restaurant',
+            'Visit the Maritime Museum and National Museum',
+            'Take a tuk-tuk to Unawatuna Beach nearby'
+        ]
+    },
+    mirissa: {
+        name: 'Mirissa',
+        icon: 'fa-water',
+        province: 'Southern Province',
+        history: 'Once a quiet fishing village, Mirissa has transformed into Sri Lanka's premier beach destination. It is famous for whale watching (blue whales and dolphins), surfing, and the iconic Coconut Tree Hill viewpoint.',
+        tips: [
+            'Go whale watching between November and April',
+            'Visit Coconut Tree Hill at sunrise',
+            'Try surfing at Weligama Bay nearby',
+            'Enjoy fresh seafood at beach restaurants',
+            'Watch the sunset from Parrot Rock'
+        ]
+    },
+    colombo: {
+        name: 'Colombo',
+        icon: 'fa-city',
+        province: 'Western Province',
+        history: 'Sri Lanka's commercial capital and largest city, Colombo blends colonial architecture with modern skyscrapers. Key attractions include the Gangaramaya Temple, Galle Face Green, Pettah Market, and the National Museum.',
+        tips: [
+            'Explore Pettah Market for local shopping',
+            'Walk along Galle Face Green at sunset',
+            'Visit the National Museum for history',
+            'Try street food at Galle Face',
+            'Take a tuk-tuk city tour'
+        ]
+    },
+    yala: {
+        name: 'Yala National Park',
+        icon: 'fa-paw',
+        province: 'Southern Province',
+        history: 'Sri Lanka's most famous wildlife sanctuary, Yala has the highest density of leopards in the world. The park covers 979 square kilometers and is home to elephants, sloth bears, crocodiles, and over 200 bird species.',
+        tips: [
+            'Book an early morning safari (best for leopards)',
+            'Bring binoculars and a camera with zoom lens',
+            'Wear neutral colors (greens, browns, beiges)',
+            'Visit during dry season (February-July)',
+            'Combine with Bundala National Park for birding'
+        ]
+    }
+};
+
+var mapLocations = document.querySelectorAll('.map-location');
+var mapInfo = document.getElementById('mapInfo');
+
+mapLocations.forEach(function(location) {
+    location.addEventListener('click', function() {
+        var placeKey = location.getAttribute('data-place');
+        var data = mapData[placeKey];
+
+        if (data) {
+            mapInfo.innerHTML = 
+                '<div class="map-info-header">' +
+                    '<div class="map-info-icon"><i class="fas ' + data.icon + '"></i></div>' +
+                    '<div>' +
+                        '<h3 class="map-info-title">' + data.name + '</h3>' +
+                        '<div class="map-info-province"><i class="fas fa-map-pin"></i> ' + data.province + '</div>' +
+                    '</div>' +
+                '</div>' +
+                '<div class="map-info-section">' +
+                    '<h4><i class="fas fa-landmark"></i> Historical Value</h4>' +
+                    '<p>' + data.history + '</p>' +
+                '</div>' +
+                '<div class="map-info-tips">' +
+                    '<h4><i class="fas fa-lightbulb"></i> Travel Tips</h4>' +
+                    '<ul>' +
+                        data.tips.map(function(tip) { return '<li><i class="fas fa-check-circle"></i> ' + tip + '</li>'; }).join('') +
+                    '</ul>' +
+                '</div>';
+
+            mapInfo.style.opacity = '0';
+            setTimeout(function() {
+                mapInfo.style.opacity = '1';
+            }, 100);
+        }
+    });
+});
+
+// ============================================
+// GALLERY LIGHTBOX (Icon-based)
+// ============================================
+var galleryItems = document.querySelectorAll('.gallery-item');
+var lightbox = document.getElementById('lightbox');
+var lightboxContent = document.getElementById('lightboxContent');
+var lightboxTitle = document.getElementById('lightboxTitle');
+var lightboxDesc = document.getElementById('lightboxDesc');
+var lightboxClose = document.getElementById('lightboxClose');
+var lightboxPrev = document.getElementById('lightboxPrev');
+var lightboxNext = document.getElementById('lightboxNext');
+
+var galleryData = Array.from(galleryItems).map(function(item) {
+    var icon = item.querySelector('.gallery-icon');
+    var title = item.querySelector('.gallery-overlay-content h4').textContent;
+    var desc = item.querySelector('.gallery-overlay-content p').textContent;
+    return { iconClass: icon.className, title: title, desc: desc };
+});
+
+var currentLightboxIndex = 0;
+
+function openLightbox(index) {
+    currentLightboxIndex = index;
+    var data = galleryData[index];
+    lightboxContent.querySelector('i').className = data.iconClass;
+    lightboxTitle.textContent = data.title;
+    lightboxDesc.textContent = data.desc;
+    lightbox.classList.add('active');
+    document.body.style.overflow = 'hidden';
+}
+
+function closeLightbox() {
+    lightbox.classList.remove('active');
+    document.body.style.overflow = '';
+}
+
+function nextImage() {
+    currentLightboxIndex = (currentLightboxIndex + 1) % galleryData.length;
+    var data = galleryData[currentLightboxIndex];
+    lightboxContent.querySelector('i').className = data.iconClass;
+    lightboxTitle.textContent = data.title;
+    lightboxDesc.textContent = data.desc;
+}
+
+function prevImage() {
+    currentLightboxIndex = (currentLightboxIndex - 1 + galleryData.length) % galleryData.length;
+    var data = galleryData[currentLightboxIndex];
+    lightboxContent.querySelector('i').className = data.iconClass;
+    lightboxTitle.textContent = data.title;
+    lightboxDesc.textContent = data.desc;
+}
+
+galleryItems.forEach(function(item, index) {
+    item.addEventListener('click', function() {
+        openLightbox(index);
+    });
+});
+
+lightboxClose.addEventListener('click', closeLightbox);
+lightboxNext.addEventListener('click', nextImage);
+lightboxPrev.addEventListener('click', prevImage);
+
+lightbox.addEventListener('click', function(e) {
+    if (e.target === lightbox) closeLightbox();
+});
+
+document.addEventListener('keydown', function(e) {
+    if (!lightbox.classList.contains('active')) return;
+    if (e.key === 'Escape') closeLightbox();
+    if (e.key === 'ArrowRight') nextImage();
+    if (e.key === 'ArrowLeft') prevImage();
+});
+
+// ============================================
+// CONTACT FORM
+// ============================================
+var contactForm = document.getElementById('contactForm');
+contactForm.addEventListener('submit', function(e) {
+    e.preventDefault();
+    var btn = contactForm.querySelector('.btn-submit');
+    var originalText = btn.innerHTML;
+    btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
+
+    setTimeout(function() {
+        btn.innerHTML = '<i class="fas fa-check"></i> Message Sent!';
+        btn.style.background = 'linear-gradient(135deg, #2D6A4F 0%, #40916C 50%, #2D6A4F 100%)';
+        contactForm.reset();
+
+        setTimeout(function() {
+            btn.innerHTML = originalText;
+            btn.style.background = '';
+        }, 3000);
+    }, 1500);
+});
+
+// ============================================
+// NEWSLETTER FORM
+// ============================================
+var newsletterForm = document.getElementById('newsletterForm');
+newsletterForm.addEventListener('submit', function(e) {
+    e.preventDefault();
+    var btn = newsletterForm.querySelector('button');
+    var originalText = btn.textContent;
+    btn.textContent = 'Subscribed!';
+    btn.style.background = 'var(--primary)';
+    btn.style.color = 'var(--dark)';
+    newsletterForm.reset();
+
+    setTimeout(function() {
+        btn.textContent = originalText;
+        btn.style.background = '';
+        btn.style.color = '';
+    }, 3000);
+});
+
+// ============================================
+// SMOOTH SCROLL FOR ANCHOR LINKS
+// ============================================
+document.querySelectorAll('a[href^="#"]').forEach(function(anchor) {
+    anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        var target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+            var offset = 80;
+            var targetPosition = target.getBoundingClientRect().top + window.pageYOffset - offset;
+            window.scrollTo({ top: targetPosition, behavior: 'smooth' });
+        }
+    });
+});
+</script>
+</body>
+</html>
